@@ -13,7 +13,7 @@ As of June 2024, CFDScript has a basic implementation with a heat transfer solve
 * Search for other linear solver alternatives with JavaScript support (currently using `lusolve` by [math.js](https://mathjs.org/)).
 
 ### Medium Term Goals (12-18 months)
-* Explore the possibility of using [vtk.js](https://github.com/Kitware/vtk-js) for results visualization.
+* Explore the possibility of using [vtk.js](https://github.com/Kitware/vtk-js) instead of [plotly.js](https://github.com/plotly/plotly.js) for results visualization.
 * Add functionality to export the results to VTK format.
 * Implement functionality for creating a geometry from given points and lines (e.g., using JSON input files).
 * Implement elliptic mesh generation (rectangular elements) on the imported geometry.
