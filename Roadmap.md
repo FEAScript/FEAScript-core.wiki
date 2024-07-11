@@ -1,8 +1,8 @@
 ## Overview
-CFDScript is an open-source JavaScript library for solving Partial Differential Equations using the Finite Element Method. It enables the creation and running of browser-based simulations for physics and engineering problems with visualization capabilities.
+CFDScript is an open-source JavaScript library for solving differential equations using the finite element method. It enables the creation and running of browser-based simulations for physics and engineering problems with visualization capabilities.
 
 ## Current Status
-As of June 2024, CFDScript has a basic implementation with a heat transfer solver ([solidHeatScript.js](https://github.com/CFDScript/CFDScript/blob/main/src/solidHeatScript.js)) available on a rectangular domain.
+As of July 2024, CFDScript has a basic implementation with a heat transfer solver ([solidHeatScript.js](https://github.com/CFDScript/CFDScript/blob/main/src/solidHeatScript.js)) available on a rectangular domain.
 
 ## Planned Features and Enhancements
 ### Short Term Goals (next 6-12 months)
