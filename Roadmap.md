@@ -8,7 +8,7 @@ As of July 2024, CFDScript has a basic implementation with a heat transfer solve
 ### Short Term Goals (next 6-12 months)
 * Develop a solver for 1D PDEs.
 * Expand and improve the documentation with more examples and tutorials.
-* Improve website appearance using [Prism](https://github.com/PrismJS/prism) for syntax highlighting of the code.
+* Improve website appearance.
 * Enable the option to select element types (linear or quadratic).
 * Search for other linear solver alternatives with JavaScript support (currently using `lusolve` by [math.js](https://mathjs.org/)).
 
