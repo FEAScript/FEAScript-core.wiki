@@ -2,7 +2,7 @@
 FEAScript is an open-source JavaScript library for solving differential equations using the finite element method. It enables the creation and running of browser-based simulations for physics and engineering problems with visualization capabilities.
 
 ## Current Status
-As of September 2024, FEAScript has a basic implementation with a heat transfer solver ([solidHeatScript.js](https://github.com/FEAScript/FEAScript/blob/main/src/solidHeatScript.js)) available on a rectangular domain.
+As of September 2024, FEAScript has a basic implementation with a heat transfer solver ([solidHeatTransferScript.js](https://github.com/FEAScript/FEAScript/blob/main/src/solvers/solidHeatTransferScript.js)) available on a rectangular domain.
 
 ## Planned Features and Enhancements
 ### Short Term Goals (next 6-12 months)
